@@ -1,0 +1,15 @@
+{
+  "name": "CAD MB",
+  "medicines": [
+    {
+      "name": "Aspirin 300mg",
+      "code": "ASP_3",
+      "max_qty": 30
+    },
+    {
+      "name": "Aspirin 100mg",
+      "code": "ASP_1",
+      "max_qty": 30
+    }
+  ]
+}
